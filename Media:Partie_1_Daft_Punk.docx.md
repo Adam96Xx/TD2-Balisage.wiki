@@ -1,6 +1,6 @@
-<h1>'''Partie 1 : Ingénierie Musicale & Hardware '''</h1>
+# Partie 1 : Ingénierie Musicale & Hardware
 
-<h2>'''1. L'art du sampling et les échantillonneurs (Samplers)'''<h2>
+## 1. L'art du sampling et les échantillonneurs (Samplers)
 
 Le premier album de Daft Punk, Homework (1997), a totalement bouleversé la musique électronique mondiale. Pourtant, ce disque n'a pas été enregistré dans un studio professionnel coûteux, mais dans la chambre de Thomas Bangalter, un espace minuscule baptisé le Daft House. Pour composer leurs morceaux, le duo n'a pas cherché à empiler les synthétiseurs modernes. Ils ont préféré baser toute leur création sur une technique bien précise : l'échantillonnage, plus communément appelé le sampling.
 
@@ -8,15 +8,15 @@ La philosophie de Daft Punk avec le sampling dépasse le simple fait de copier e
 
 Pour réaliser ce travail de chirurgie musicale, le duo utilisait trois machines clés dans leur studio :
 
-1. '''L'Ensoniq ASR-10''' : C'était le sampler principal et le cœur du studio pour l'album Homework. Ce clavier-échantillonneur permettait de capturer les boucles de vinyles, de les découper et de leur appliquer des effets intégrés très puissants pour l'époque, réputés pour donner un son très lourd et enveloppant.
+1. **L'Ensoniq ASR-10** : C'était le sampler principal et le cœur du studio pour l'album Homework. Ce clavier-échantillonneur permettait de capturer les boucles de vinyles, de les découper et de leur appliquer des effets intégrés très puissants pour l'époque, réputés pour donner un son très lourd et enveloppant.
 
-2. '''L'E-mu SP-1200''' : Une machine légendaire datant des années 80, adorée pour son grain sonore très particulier. Elle travaille avec une résolution numérique basse de seulement 12-bits. Cette contrainte technique apportait une saturation naturelle, un côté "lo-fi" (basse fidélité) et un punch rythmique inimitable qui est devenu l'une des marques de fabrique du groupe.
+2. **L'E-mu SP-1200** : Une machine légendaire datant des années 80, adorée pour son grain sonore très particulier. Elle travaille avec une résolution numérique basse de seulement 12-bits. Cette contrainte technique apportait une saturation naturelle, un côté "lo-fi" (basse fidélité) et un punch rythmique inimitable qui est devenu l'une des marques de fabrique du groupe.
 
-3. '''Le Roland S-760''' : Ce module servait principalement en fin de chaîne créative. Le duo y transférait ses boucles pour finaliser les découpes de manière extrêmement précise avant d'envoyer le résultat final vers leur ordinateur.
+3. **Le Roland S-760** : Ce module servait principalement en fin de chaîne créative. Le duo y transférait ses boucles pour finaliser les découpes de manière extrêmement précise avant d'envoyer le résultat final vers leur ordinateur.
 
 Plusieurs morceaux cultes de l'album illustrent parfaitement cette maîtrise technique. Dans le titre "Da Funk", ils ont capturé un break de batterie du légendaire Barry White pour l'accélérer et le mélanger à des lignes de basse électroniques. Plus tard, sur l'album Discovery, ils pousseront le concept à l'extrême sur "Harder, Better, Faster, Stronger" en découpant le morceau "Cola Bottle Baby" d'Edwin Birdsong de façon si rythmée et saccadée que l'échantillon d'origine en devient presque méconnaissable, créant ainsi un groove robotique totalement nouveau.
 
-<h2>'''Partie 1B : Les boîtes à rythmes et l'énergie brute de la Roland TR-909'''<h2>
+## Partie 1B : Les boîtes à rythmes et l'énergie brute de la Roland TR-909
 
 Si le sampling apporte la mélodie et l'ambiance, c'est la boîte à rythmes qui donne l'énergie et la puissance physique aux morceaux de Daft Punk. Pour leur premier album, le duo a refusé d'utiliser les sons propres et parfaits des studios professionnels de l'époque. Ils ont préféré se tourner vers des machines analogiques vintage, devenant ainsi des figures incontournables de la culture des boîtes à rythmes.
 La pièce maîtresse de leur rythme est la légendaire Roland TR-909, une machine sortie en 1983.
@@ -25,7 +25,7 @@ La pièce maîtresse de leur rythme est la légendaire Roland TR-909, une machin
 
 Dans un morceau comme "Revolution 909", la machine est poussée dans ses retranchements. Le duo ne se contentait pas de programmer un rythme passif ; ils modifiaient en direct la tonalité, le volume et l'égalisation des cymbales et des claps pendant l'enregistrement. Cette manipulation humaine des potards de la machine donnait un aspect vivant et une dynamique brute à leur musique de club.
 
-<h2>'''Partie 1C : L'effet signature – La compression lourde et le son "French Touch" '''<h2>
+## Partie 1C : L'effet signature – La compression lourde et le son "French Touch" '''<h2>
 
 Le véritable secret de fabrication de Daft Punk, celui qui a créé une onde de choc mondiale et défini le genre musical de la "French Touch", réside dans un traitement sonore bien particulier : la compression lourde. Dans les années 90, les ingénieurs du son utilisaient les compresseurs de manière très subtile pour lisser les volumes. Daft Punk a fait exactement l'inverse en l'utilisant comme un effet créatif extrême.
 
