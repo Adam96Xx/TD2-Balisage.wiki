@@ -16,7 +16,7 @@ Le groupe '''Daft Punk''', formé par Thomas Bangalter et Guy-Manuel de Homem-Ch
 ==Sommaire de notre Wiki ==
 Chaque membre du groupe a rédigé deux sous-pages thématiques détaillées. Cliquez sur les liens ci-dessous pour explorer notre travail :
 
-===Partie 1 : Ingénierie Musicale & Hardware ===
+===Partie 1 : Ingénierie Musicale & Hardware === 
 Cette partie se concentre sur le matériel, le code musical et l'évolution de leur studio.
 
 ''• '''Matériel fétiche''' : Utilisation des samplers et boîtes à rythmes iconiques comme la Roland TR-909.''
@@ -24,7 +24,8 @@ Cette partie se concentre sur le matériel, le code musical et l'évolution de l
 ''• '''Effets signatures''' : Usage intensif de la Talkbox et du vocodeur pour robotiser les voix.''
 
 ''• '''Évolution sonore''' : Passage du home-studio brut (Homework) à l'enregistrement analogique XXL (Random Access Memories).''
-* [[Partie 1 : La Révolution Technique (Machines & Production)]]
+* [[page 1]]  
+* [[page 2]]
 
 ===Partie 2 : Identité Visuelle & Robotique ===
 Cette partie traite de la création technique de leur univers visuel et de leurs personnages.
@@ -34,7 +35,8 @@ Cette partie traite de la création technique de leur univers visuel et de leurs
 ''• '''Technologie embarquée''' : Intégration d'écrans LED synchronisés avec le rythme dans leurs premiers casques.''
 
 ''• '''Cinéma et animation''' : Collaboration avec Leiji Matsumoto (Interstella 5555) et réalisation du film Electroma.''
-* [[Partie 2 : L'Identité Visuelle (Les Casques & L'Imagerie)]]
+* [[page 1]]   
+* [[page 2]]
 
 ===Partie 3 : Stratégie Marketing & Communication ===
 Cette partie analyse leur gestion de l'image de marque et l'impact culturel mondial.
@@ -45,7 +47,8 @@ Cette partie analyse leur gestion de l'image de marque et l'impact culturel mond
 
 ''• '''Héritage culturel''' : Influence majeure sur la French Touch et collaborations avec la Pop (The Weeknd).''
 
-* [[Partie 3 : La Stratégie Marketing (L'Anonymat & Le Buzz)]] 
+* [[page 1]]  
+* [[page 2]]
 
 
 ==Synthèse des Thématiques Évaluées ==
