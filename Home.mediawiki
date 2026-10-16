@@ -1,0 +1,76 @@
+__NOTOC__
+{| class="wikitable" style="width: 100%; background-f9f9f9; border: 2px solid #222;"
+|-
+
+| style="text-align: center; padding: 20px;" | =Daft Punk & La Technologie =
+'' Comment deux Français cachés sous des casques de robots ont révolutionné la musique électronique mondiale grâce aux samplers, aux synthétiseurs et à une stratégie marketing légendaire.''
+|}
+
+== Introduction générale ==
+Le groupe '''Daft Punk''', formé par Thomas Bangalter et Guy-Manuel de Homem-Christo, est l'un des piliers de la <strong>musique électronique</strong> '''French Touch'''. Ce projet de TD explore comment le duo a utilisé l'innovation technique, l'imagerie futuriste et le culte du secret pour s'imposer sur la scène internationale.
+
+<blockquote>
+« La technologie a toujours été au cœur de notre démarche, mais notre but était de lui donner une âme humaine. »
+</blockquote> 
+
+==Sommaire de notre Wiki ==
+Chaque membre du groupe a rédigé deux sous-pages thématiques détaillées. Cliquez sur les liens ci-dessous pour explorer notre travail :
+
+===Partie 1 : Ingénierie Musicale & Hardware ===
+Cette partie se concentre sur le matériel, le code musical et l'évolution de leur studio.
+
+''• '''Matériel fétiche''' : Utilisation des samplers et boîtes à rythmes iconiques comme la Roland TR-909.''
+
+''• '''Effets signatures''' : Usage intensif de la Talkbox et du vocodeur pour robotiser les voix.''
+
+''• '''Évolution sonore''' : Passage du home-studio brut (Homework) à l'enregistrement analogique XXL (Random Access Memories).''
+* [[Partie 1 : La Révolution Technique (Machines & Production)]]
+
+===Partie 2 : Identité Visuelle & Robotique ===
+Cette partie traite de la création technique de leur univers visuel et de leurs personnages.
+
+''• '''Naissance des robots''' : Transition des masques en plastique aux casques futuristes en 2001.''
+
+''• '''Technologie embarquée''' : Intégration d'écrans LED synchronisés avec le rythme dans leurs premiers casques.''
+
+''• '''Cinéma et animation''' : Collaboration avec Leiji Matsumoto (Interstella 5555) et réalisation du film Electroma.''
+* [[Partie 2 : L'Identité Visuelle (Les Casques & L'Imagerie)]]
+
+===Partie 3 : Stratégie Marketing & Communication ===
+Cette partie analyse leur gestion de l'image de marque et l'impact culturel mondial.
+
+''• '''Culte du secret''' : Utilisation de l'anonymat complet pour laisser la musique au premier plan.''
+
+''• '''Campagnes virales''' : Teasing mondial ultra-calculé avec des micro-extraits pour l'album de 2013.''
+
+''• '''Héritage culturel''' : Influence majeure sur la French Touch et collaborations avec la Pop (The Weeknd).''
+
+* [[Partie 3 : La Stratégie Marketing (L'Anonymat & Le Buzz)]] 
+
+
+==Synthèse des Thématiques Évaluées ==
+Voici une matrice comparative des éléments technologiques clés analysés dans notre travail :
+
+{| class="wikitable sortable" style="margin: 10px auto; width: 90%;"
+|+ Tableau de bord des technologies Daft Punk
+|-
+! scope="col" | Thématique
+! scope="col" | Technologie Majeure
+! scope="col" | Impact Culturel
+! scope="col" | Complexité
+|-
+
+| '''Production''' || Sampler Roland TR-909 || Création du son "French Touch" || Medium
+|-
+
+| '''Visuel''' || Casques LED d'Alterian Inc. || Icônes de la pop culture mondiale || Élevée
+|-
+
+| '''Marketing''' || Algorithmes & Teasing Web || Révolution des codes de l'industrie || Élevée
+|}
+
+==Consignes de navigation ==
+<div style="background-color: #fff3cd; border-left: 5px solid #ffc107; padding: 15px; margin: 10px 0;">
+* '''Rappel important :''' Ne modifiez pas la structure de cette page d'accueil sans l'accord des 3 membres du groupe.
+* '''Sources :''' Chaque sous-page intègre sa propre section bibliographique avec des liens externes cliquables.
+</div>
