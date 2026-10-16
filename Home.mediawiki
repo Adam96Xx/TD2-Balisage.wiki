@@ -24,8 +24,8 @@ Cette partie se concentre sur le matériel, le code musical et l'évolution de l
 ''• '''Effets signatures''' : Usage intensif de la Talkbox et du vocodeur pour robotiser les voix.''
 
 ''• '''Évolution sonore''' : Passage du home-studio brut (Homework) à l'enregistrement analogique XXL (Random Access Memories).''
-* [[page 1]]  
-* [[page 2]]
+* [[La Révolution Technique (Machines & Production)]]  
+
 
 ===Partie 2 : Identité Visuelle & Robotique ===
 Cette partie traite de la création technique de leur univers visuel et de leurs personnages.
@@ -35,8 +35,7 @@ Cette partie traite de la création technique de leur univers visuel et de leurs
 ''• '''Technologie embarquée''' : Intégration d'écrans LED synchronisés avec le rythme dans leurs premiers casques.''
 
 ''• '''Cinéma et animation''' : Collaboration avec Leiji Matsumoto (Interstella 5555) et réalisation du film Electroma.''
-* [[page 1]]   
-* [[page 2]]
+* [[L'Identité Visuelle (Les Casques & L'Imagerie)]]   
 
 ===Partie 3 : Stratégie Marketing & Communication ===
 Cette partie analyse leur gestion de l'image de marque et l'impact culturel mondial.
@@ -47,9 +46,7 @@ Cette partie analyse leur gestion de l'image de marque et l'impact culturel mond
 
 ''• '''Héritage culturel''' : Influence majeure sur la French Touch et collaborations avec la Pop (The Weeknd).''
 
-* [[page 1]]  
-* [[page 2]]
-
+* [[La Stratégie Marketing (L'Anonymat & Le Buzz)]]
 
 ==Synthèse des Thématiques Évaluées ==
 Voici une matrice comparative des éléments technologiques clés analysés dans notre travail :
