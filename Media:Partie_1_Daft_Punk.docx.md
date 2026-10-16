@@ -25,10 +25,10 @@ La pièce maîtresse de leur rythme est la légendaire Roland TR-909, une machin
 
 Dans un morceau comme "Revolution 909", la machine est poussée dans ses retranchements. Le duo ne se contentait pas de programmer un rythme passif ; ils modifiaient en direct la tonalité, le volume et l'égalisation des cymbales et des claps pendant l'enregistrement. Cette manipulation humaine des potards de la machine donnait un aspect vivant et une dynamique brute à leur musique de club.
 
-## Partie 1C : L'effet signature – La compression lourde et le son "French Touch" '''<h2>
+## Partie 1C : L'effet signature – La compression lourde et le son "French Touch"
 
 Le véritable secret de fabrication de Daft Punk, celui qui a créé une onde de choc mondiale et défini le genre musical de la "French Touch", réside dans un traitement sonore bien particulier : la compression lourde. Dans les années 90, les ingénieurs du son utilisaient les compresseurs de manière très subtile pour lisser les volumes. Daft Punk a fait exactement l'inverse en l'utilisant comme un effet créatif extrême.
 
 Pour y parvenir, ils ont utilisé une machine très bon marché et méprisée par les grands studios : le compresseur Alesis 3630. Cet appareil coûtait à peine une centaine d'euros. En poussant les réglages de ce compresseur à leur maximum et en liant son déclenchement au rythme de la grosse caisse (une technique appelée "sidechain compression"), ils ont inventé l'effet de "pompage".
 
-Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le reste de la musique (les samples de guitare ou de synthétiseur) s'écrase brutalement avant de remonter en volume juste après. Cela crée une sensation d'aspiration et de puissance sonore irrésistible pour l'auditeur. Ce choix technique audacieux a prouvé qu'avec du matériel grand public et un peu de génie, on pouvait révolutionner l'histoire de la production musicale.""******
+Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le reste de la musique (les samples de guitare ou de synthétiseur) s'écrase brutalement avant de remonter en volume juste après. Cela crée une sensation d'aspiration et de puissance sonore irrésistible pour l'auditeur. Ce choix technique audacieux a prouvé qu'avec du matériel grand public et un peu de génie, on pouvait révolutionner l'histoire de la production musicale.
