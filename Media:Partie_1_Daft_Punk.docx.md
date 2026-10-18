@@ -51,7 +51,7 @@ Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le 
 
 * **Image de l'Ensoniq ASR-10 :** [Lien Image - Ensoniq ASR-10 (Vintage Synth Explorer)](https://www.vintagesynth.com/sites/default/files/2017-05/ensoniq_asr10.jpg)
 
-* **Image de l'E-mu SP-1200 :** [Lien Image - E-mu SP-1200 (Wikimedia Commons)](https://fr.audiofanzine.com/bar/e-mu/sp-1200/)
+* **Image de l'E-mu SP-1200 :** [Lien Image - E-mu SP-1200 (Wikimedia Commons)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSldjddfyTqXbEBFgIhL2MqSk0rBDpXpg55bx7z8lVxEg&s=10)
 
 * **Image du Roland S-760 :** [Lien Image - Roland S-760 Sampler Module](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGebpxHSTah_VWUmFiR5hdhUMabMCuxUaYSkvXJdk02g&s=10)
 
@@ -59,4 +59,4 @@ Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le 
 
 * **Image du compresseur Alesis 3630 :** [Lien Image - Alesis 3630 Compressor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2blMqaeskjg-agnC9P6O3carIq-BAXEOivwj2HwWNg&s=10)
 
-* **Image du vinyle "Cola Bottle Baby" - Edwin Birdsong :** [Lien Image - Cover Cola Bottle Baby (Discogs)](https://i.discogs.com/U5aA-Hw6z_3A4Ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI2/MjAtMTUxOTkxMTA0/MS01NDI5LmpwZWc.jpeg)
+* **Image du vinyle "Cola Bottle Baby" - Edwin Birdsong :** [Lien Image - Cover Cola Bottle Baby (Discogs)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSN26llG97JHFQTpxIGLRVEbd9Scjlj_VuLv1FTx9bjQ&s=10)
