@@ -32,3 +32,31 @@ Le véritable secret de fabrication de Daft Punk, celui qui a créé une onde de
 Pour y parvenir, ils ont utilisé une machine très bon marché et méprisée par les grands studios : le compresseur Alesis 3630. Cet appareil coûtait à peine une centaine d'euros. En poussant les réglages de ce compresseur à leur maximum et en liant son déclenchement au rythme de la grosse caisse (une technique appelée "sidechain compression"), ils ont inventé l'effet de "pompage".
 
 Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le reste de la musique (les samples de guitare ou de synthétiseur) s'écrase brutalement avant de remonter en volume juste après. Cela crée une sensation d'aspiration et de puissance sonore irrésistible pour l'auditeur. Ce choix technique audacieux a prouvé qu'avec du matériel grand public et un peu de génie, on pouvait révolutionner l'histoire de la production musicale.
+
+### Déploiement / Références
+
+## Sources & Références
+
+* **Matériel de studio pour Homework (Mixmag) :** [Source : Mixmag - Here's a list of all the gear Daft Punk used to make 'Homework'](https://mixmag.net/read/daft-punk-homework-tech-gear-equipment-news)
+
+* **Matériel et chaîne d'enregistrement (MusicTech) :** [Source : MusicTech - Daft Punk's gear list for Homework](https://musictech.com/news/daft-punk-gear-list-1997-homework-album/)
+
+* **Fiche technique Roland TR-909 :** [Source : Roland - Synthétiseur TR-909 Rhythm Performer](https://www.roland.com/fr/products/rc_tr-909/)
+
+* **Sampling "Cola Bottle Baby" / Edwin Birdsong :** [Source : WhoSampled - Harder Better Faster Stronger by Daft Punk](https://www.whosampled.com/sample/493/Daft-Punk-Harder,-Better,-Faster,-Stronger-Edwin-Birdsong-Cola-Bottle-Baby/)
+
+* **Rôle du compresseur Alesis 3630 dans la French Touch :** [Source : Drey Andersson - The $300 Compressor That Made French House](https://dreyandersson.com/blog/the-alesis-3630-legendary-french-house-compressor/)
+
+### Liens des Images d'illustrations
+
+* **Image de l'Ensoniq ASR-10 :** [Lien Image - Ensoniq ASR-10 (Vintage Synth Explorer)](https://www.vintagesynth.com/sites/default/files/2017-05/ensoniq_asr10.jpg)
+
+* **Image de l'E-mu SP-1200 :** [Lien Image - E-mu SP-1200 (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/2/23/E-mu_SP-1200.jpg)
+
+* **Image du Roland S-760 :** [Lien Image - Roland S-760 Sampler Module](https://www.vintagesynth.com/sites/default/files/2017-05/roland_s760.jpg)
+
+* **Image de la Roland TR-909 :** [Lien Image - Roland TR-909 Drum Machine (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/a/a7/Roland_TR-909_Rhythm_Performer.jpg)
+
+* **Image du compresseur Alesis 3630 :** [Lien Image - Alesis 3630 Compressor](https://upload.wikimedia.org/wikipedia/commons/e/eb/Alesis_3630_compressor.jpg)
+
+* **Image du vinyle "Cola Bottle Baby" - Edwin Birdsong :** [Lien Image - Cover Cola Bottle Baby (Discogs)](https://i.discogs.com/U5aA-Hw6z_3A4Ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI2/MjAtMTUxOTkxMTA0/MS01NDI5LmpwZWc.jpeg)
