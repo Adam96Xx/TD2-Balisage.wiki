@@ -33,9 +33,9 @@ Pour y parvenir, ils ont utilisé une machine très bon marché et méprisée pa
 
 Concrètement, à chaque fois que la grosse caisse de la Roland TR-909 tape, le reste de la musique (les samples de guitare ou de synthétiseur) s'écrase brutalement avant de remonter en volume juste après. Cela crée une sensation d'aspiration et de puissance sonore irrésistible pour l'auditeur. Ce choix technique audacieux a prouvé qu'avec du matériel grand public et un peu de génie, on pouvait révolutionner l'histoire de la production musicale.
 
-### Déploiement / Références
+## Déploiement / Références
 
-## Sources & Références
+### Sources & Références
 
 * **Matériel de studio pour Homework (Mixmag) :** [Source : Mixmag - Here's a list of all the gear Daft Punk used to make 'Homework'](https://mixmag.net/read/daft-punk-homework-tech-gear-equipment-news)
 
