@@ -1,38 +1,33 @@
+# Partie 2 : Identité Visuelle et Robotique
 
-# <h1>Partie 2 : Identité Visuelle et Robotique</h1>
+Les Daft Punk, l’une des icônes de ces dernières générations, forment un tandem français qui se distingue visuellement, notamment par le port de casques atypiques. Grâce à leur marque de fabrique, ils sont reconnus sans même devoir montrer leur visage.
 
-Les Daft Punk, l’une des icônes incontournables de ces dernières générations, forment un tandem français qui se distingue avant tout visuellement, notamment par le port de casques atypiques. Grâce à cette marque de fabrique unique, ils ont réussi l'exploit d'être reconnus instantanément à travers le monde entier sans même devoir montrer leur visage.
+## 2A : La technologie et l’histoire des casques
 
+Le processus de fabrication et l’innovation technique
 
-## 2A : La technologie et l'histoire des casques
+Le processus de fabrication des casques a été publié par les Daft Punk en 2021 sur Twitter. On peut y voir les dimensions du casque, des prototypes utilisés, les différents modèles et designs, ainsi que leur fonctionnement. Ils ont même publié le schéma des LED et comment elles sont reliées entre elles. Les LED sont basées sur des matrices pour qu’elles soient synchronisées entre elles et avec la musique. Les LED sont multicolores, ce qui attire encore plus le regard vers eux.
 
-### Le processus de fabrication et l'innovation technique
+### Le mythe de la transformation et la quête d’anonymat
 
-Le processus de fabrication détaillé de ces protections futuristes a été partagé publiquement par les Daft Punk en 2021 sur les réseaux sociaux. Les documents techniques dévoilent les dimensions précises des casques, les différents prototypes utilisés au fil des années, ainsi que les évolutions de designs et de fonctionnement.
+Malgré les on-dit, les Daft Punk ont passé une partie de leur carrière à se produire sans leurs casques, sous un autre nom. En 2001, tout change et ils instaurent leur marque de fabrique, à la même époque que leur album Discovery. L’explication qu’ils apportent est un peu insolite : « Nous n’avons pas choisi de devenir des robots. Il y a eu un accident dans notre studio. Nous étions en train de travailler sur le sampler quand, le 9 septembre 1999, à 9h09 très exactement, il a explosé. Lorsque nous avons repris conscience, nous étions des robots ».
 
-Le groupe a même révélé le schéma électronique interne des LED et la manière dont elles sont reliées entre elles. Ces lumières multicolores, conçues pour attirer le regard, reposent sur des matrices électroniques complexes. Ce système permet de synchroniser parfaitement les animations lumineuses entre elles, mais aussi de les caler directement sur le rythme de la musique qu'ils jouent.
+L’une des raisons principales du port de ces casques est leur anonymat. Lorsqu’on est une star, la vie privée est menacée au moment où l’on se fait connaître autour du globe. Ils déclarent : « Nous essayons de séparer notre vie privée de notre vie publique. La célébrité nous embarrasse, Nous ne voulons pas être reconnus dans la rue. Les médias ont accepté de nous laisser porter des masques, ce qui nous ravit. Peut-être que cela déçoit les gens, mais c’est la seule façon pour nous de faire de la musique », disent-ils en 2007.
 
-### Le mythe de la transformation et la quête d'anonymat
-
-Malgré les idées reçues, les Daft Punk ont passé une partie du début de leur carrière à se produire à visage découvert ou sous un autre nom. Le grand tournant a lieu en 2001, à l’époque de la sortie de leur deuxième album intitulé Discovery. C'est à ce moment précis qu'ils installent définitivement leur imagerie robotique. Pour expliquer ce changement, ils partagent une histoire officielle particulièrement insolite : ils racontent qu'un accident s'est produit dans leur studio le 9 septembre 1999 à 9h09 très exactement, alors qu'ils manipulaient un échantillonneur. L'appareil a explosé et, à leur réveil, ils étaient devenus des robots.
-
-Au-delà de l'histoire fictive, la raison principale de cette démarche est la préservation absolue de leur anonymat. Le duo a toujours cherché à protéger sa vie privée face aux dangers de la célébrité internationale. Ils expliquaient en 2007 que les masques restaient la seule solution viable pour eux de faire de la musique en toute liberté, sans être reconnus dans la rue ou importunés par les médias. Pour parfaire cette illusion de cyborgs, ils associaient leurs casques à des gants et des mains en métal lors de leurs clips et de leurs séances photo promotionnelles.
-
+La première vidéo démontrant les casques est vraiment impressionnante lorsqu’on se dit que c’était le début d’une grande ère pour la musique. Ils ont aussi fait des séances photo avec leurs casques ainsi qu’avec des mains en métal pour répliquer l’apparence d’un robot.
 
 ## 2B : Projets cinématographiques et Interstella 5555
 
-### Un film d'animation sans dialogue
+Un film d’animation sans dialogue
 
-L'univers visuel des Daft Punk s'est grandement prolongé à travers le cinéma, notamment avec le long-métrage Interstella 5555: The Story of the Secret Star System. Il s'agit d'un film d'animation franco-japonais de science-fiction très particulier car il ne comporte aucun dialogue écrit ou parlé. Il a été réalisé par Kazuhisa Takenouchi au sein du célèbre studio Toei Animation, connu pour son travail sur la franchise Dragon Ball.
+Interstella 5555: The Story of the Secret Star System (インターステラ5555, Intāsutera fō faibu), est un film d’animation franco-japonais de science-fiction où aucun personnage ne dialogue, réalisé par Kazuhisa Takenouchi et par Toei Animation (un studio japonais qui a repris l’animation de Dragon Ball pour Dragon Ball Super).
 
-Le scénario met en scène un groupe de quatre musiciens extraterrestres à la peau bleue, comprenant notamment un chanteur-synthétiseur et le guitariste Arpegius. Ces artistes sont soudainement enlevés par un commando spatial d’élite venu des confins de l'univers. Pour les secourir, un héros nommé Shep se lance dans l'aventure à bord de son vaisseau spatial, alerté par un système d'alarme automatique. Shep est à la fois un ami proche du groupe et secrètement amoureux de Stella, la bassiste de la formation.
+Dans le film, on peut trouver quatre musiciens extraterrestres avec la peau bleue (un chanteur et joueur de synthétiseur, Arpegius le guitariste, etc.). Ces personnages sont enlevés par un commando spatial d’élite venu de l’autre côté de l’espace avec son vaisseau spatial.
+
+Le héros qui vient sauver nos musiciens s’appelle Shep. Il est alerté grâce à un système d’alarme automatique. Il est un expert de l’espace mais surtout l’ami du groupe et l’amoureux de Stella, la bassiste : c’est le début d’une grande aventure !
+
+Je vous invite à regarder la suite du film pour en savoir plus ;)
 
 ### Impact culturel et message engagé
 
-Le film Interstella 5555 a joué un rôle clé puisqu'il a servi de support visuel intégral à l'album Discovery, créant une campagne promotionnelle croisée très efficace pour les deux œuvres. Au-delà du divertissement, l'histoire porte un message politique fort en dénonçant les conditions de travail abusives des musiciens au sein de l'industrie du disque, un traitement que l'œuvre compare à une forme d'esclavage moderne.
-
-Aujourd'hui, ce chef-d'œuvre visuel bénéficie d'une seconde jeunesse grâce à une version entièrement remastérisée en haute définition 4K à l'aide de l'intelligence artificielle. À travers ce projet cinématographique, les Daft Punk ont prouvé qu'ils savaient utiliser leur notoriété pour défendre des causes qui leur tenaient à cœur, en plus de livrer des compositions musicales majeures.
-
-
-
-
+Le film Interstella 5555 a aussi servi de visuel à l’album Discovery des Daft Punk, ce qui a fait de la publicité à la fois pour le film et pour l’album. L’histoire dénonce aussi les conditions de travail des musiciens, qui sont comparables à de l’esclavage moderne. Il existe aussi une version remastérisée en 4K grâce à l’intelligence artificielle. Pour résumer, les Daft Punk se sont donc aussi mobilisés pour des causes qui leur tenaient à cœur en plus de leurs chefs-d’œuvre musicaux et cinématographiques.
